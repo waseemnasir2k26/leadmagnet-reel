@@ -4,7 +4,7 @@ Free blueprint PDF.
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 [Download the PDF](ai-auto-edit-reel-pipeline.pdf)
 
